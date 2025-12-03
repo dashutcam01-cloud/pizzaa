@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html" class="active"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="page-header fade-in">
+            <h1 class="page-title">КОНТАКТЫ</h1>
+            <p class="page-subtitle">Свяжитесь с нами для сотрудничества, вопросов или просто чтобы сказать привет!</p>
+        </div>
+
+        <section class="section fade-in">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Электронная почта</h3>
+                    <p>Для общих вопросов и сотрудничества:</p>
+                    <p><strong>info@pizza-music.ru</strong></p>
+                    <p>Для заказов в магазине:</p>
+                    <p><strong>shop@pizza-music.ru</strong></p>
+                    <a href="mailto:info@pizza-music.ru" class="contact-link">
+                        Написать письмо <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Телефоны</h3>
+                    <p>По вопросам концертов и выступлений:</p>
+                    <p><strong>+7 (495) 123-45-67</strong></p>
+                    <p>Техническая поддержка сайта:</p>
+                    <p><strong>+7 (800) 555-35-35</strong></p>
+                    <a href="tel:+74951234567" class="contact-link">
+                        Позвонить сейчас <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3>Telegram</h3>
+                    <p>Быстрая связь через Telegram:</p>
+                    <p><strong>@pizza_music_bot</strong></p>
+                    <p>Официальный бот для поклонников</p>
+                    <a href="https://t.me/pizza_music_bot" target="_blank" class="contact-link">
+                        Написать в Telegram <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Офис группы</h3>
+                    <p><strong>Москва, ул. Арбат, 25</strong></p>
+                    <p>Бизнес-центр "Арбат Плаза"</p>
+                    <p>Пн-Пт: 10:00-19:00</p>
+                    <a href="#map" class="contact-link">
+                        Посмотреть на карте <i class="fas fa-map"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-comments"></i> Форма обратной связи</h2>
+                <div class="form-container" style="max-width: 800px;">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Ваше имя *</label>
+                            <input type="text" id="contactName" name="name" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" name="email" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactType">Тема обращения *</label>
+                            <select id="contactType" name="type" class="form-select" required>
+                                <option value="">-- Выберите тему --</option>
+                                <option value="collaboration">Сотрудничество</option>
+                                <option value="concert">Организация концерта</option>
+                                <option value="press">Пресса и СМИ</option>
+                                <option value="fan">Вопрос от поклонника</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactMessage">Сообщение *</label>
+                            <textarea id="contactMessage" name="message" class="form-textarea" rows="5" required placeholder="Напишите ваше сообщение здесь..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="form-submit">
+                                <i class="fas fa-paper-plane"></i> Отправить сообщение
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in" id="map">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-map-marked-alt"></i> Мы на карте</h2>
+                <div style="width: 100%; height: 400px; background: rgba(255, 255, 255, 0.05); border-radius: 10px; overflow: hidden; position: relative;">
+                    <!-- Здесь можно вставить реальную карту -->
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: rgba(10, 10, 10, 0.7);">
+                        <div style="text-align: center; padding: 2rem;">
+                            <i class="fas fa-map-marked-alt" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                            <h3 style="margin-bottom: 0.5rem; color: var(--light);">Карта офиса группы</h3>
+                            <p style="color: var(--gray);">Москва, ул. Арбат, 25<br>Бизнес-центр "Арбат Плаза", 5 этаж</p>
+                            <p style="color: var(--secondary); margin-top: 1rem;">
+                                <i class="fas fa-subway"></i> Станции метро: Арбатская, Смоленская
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-users"></i> Для СМИ и прессы</h2>
+                <div class="press-contacts">
+                    <div class="press-contact">
+                        <h3><i class="fas fa-user-tie"></i> Пресс-секретарь</h3>
+                        <p><strong>Анна Смирнова</strong></p>
+                        <p>Телефон: +7 (916) 123-45-67</p>
+                        <p>Email: press@pizza-music.ru</p>
+                    </div>
+                    <div class="press-contact">
+                        <h3><i class="fas fa-photo-video"></i> Фото и видео материалы</h3>
+                        <p>Доступны для скачивания в <a href="#" style="color: var(--secondary);">пресс-ките</a></p>
+                        <p>Требуется предварительное согласование</p>
+                    </div>
+                    <div class="press-contact">
+                        <h3><i class="fas fa-calendar-check"></i> Интервью и съемки</h3>
+                        <p>Заявки принимаются за 2 недели</p>
+                        <p>Только по предварительной договоренности</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Обработка формы обратной связи
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const submitBtn = this.querySelector('.form-submit');
+                const originalText = submitBtn.innerHTML;
+                
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Отправка...';
+                submitBtn.disabled = true;
+                
+                setTimeout(() => {
+                    alert('Спасибо за ваше сообщение! Мы свяжемся с вами в ближайшее время.');
+                    contactForm.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }, 1500);
+            });
+        }
+    </script>
+</body>
+</html>

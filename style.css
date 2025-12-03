@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="title animate-pop">ГРУППА <span class="highlight">«ПИЦЦА»</span></h1>
+            <p class="subtitle">Российская поп-группа, покорившая сердца миллионов</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn-primary">Узнать больше</a>
+                <a href="order.html" class="btn-secondary">Заказать музыку <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Группа Пицца" class="hero-img">
+            <div class="image-overlay"></div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container">
+        <section id="about" class="section fade-in">
+            <h2 class="section-title"><i class="fas fa-music"></i> Добро пожаловать на официальный сайт</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Группа <strong>«Пицца»</strong> — одна из самых популярных российских поп-групп, образованная в 2010 году в Москве. Коллектив известен своим уникальным звучанием, сочетающим элементы поп-музыки, хип-хопа, регги и фанка.</p>
+                    <p>На нашем сайте вы найдете полную информацию о группе: историю создания, биографии участников, дискографию, фильмографию и последние новости.</p>
+                    <p>Этот сайт создан в учебных целях для демонстрации возможностей веб-разработки. Более полную информацию о группе вы можете найти на официальных ресурсах.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3>14+</h3>
+                        <p>Лет на сцене</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5</h3>
+                        <p>Студийных альбомов</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>150+</h3>
+                        <p>Концертов в год</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Быстрые ссылки -->
+        <section class="section quick-links">
+            <h2 class="section-title"><i class="fas fa-rocket"></i> Быстрый доступ</h2>
+            <div class="links-grid">
+                <a href="info.html" class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Состав группы</h3>
+                    <p>Узнайте об участниках группы «Пицца»</p>
+                </a>
+                <a href="discography.html" class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-album"></i>
+                    </div>
+                    <h3>Дискография</h3>
+                    <p>Все альбомы и синглы группы</p>
+                </a>
+                <a href="history.html" class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-timeline"></i>
+                    </div>
+                    <h3>История успеха</h3>
+                    <p>От Уфы до всероссийской славы</p>
+                </a>
+                <a href="order.html" class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Магазин</h3>
+                    <p>Закажите альбомы и мерч группы</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Последний релиз -->
+        <section class="section highlight-section">
+            <div class="release-card">
+                <div class="release-info">
+                    <span class="release-badge">НОВЫЙ РЕЛИЗ</span>
+                    <h2>СИНГЛ "ИНДИГО"</h2>
+                    <p>Совместно с Gayana • 2024 год</p>
+                    <p>Новый трек группы «Пицца» в коллаборации с певицей Gayana уже на всех цифровых площадках!</p>
+                    <div class="release-buttons">
+                        <a href="#" class="btn-stream"><i class="fab fa-spotify"></i> Слушать</a>
+                        <a href="order.html" class="btn-buy">Купить <i class="fas fa-shopping-cart"></i></a>
+                    </div>
+                </div>
+                <div class="release-image">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Новый альбом">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

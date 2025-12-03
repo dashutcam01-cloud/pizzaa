@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Источники</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+   <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Дискография</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* Специфические стили для дискографии */
+        .discography-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            border-radius: 20px;
+        }
+        
+        .albums-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .album-card-large {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .album-card-large:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary);
+        }
+        
+        .album-cover-large {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .album-cover-large img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .album-card-large:hover .album-cover-large img {
+            transform: scale(1.1);
+        }
+        
+        .album-year-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .album-info-large {
+            padding: 1.5rem;
+        }
+        
+        .album-title-large {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--light);
+        }
+        
+        .album-tracks {
+            margin: 1rem 0;
+        }
+        
+        .track-item {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .track-item:last-child {
+            border-bottom: none;
+        }
+        
+        .track-number {
+            color: var(--primary);
+            font-weight: 600;
+            margin-right: 10px;
+        }
+        
+        .track-play {
+            color: var(--secondary);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .track-play:hover {
+            color: var(--primary);
+        }
+        
+        .album-stats {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        .singles-section {
+            margin-top: 4rem;
+        }
+        
+        .singles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .single-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 1rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .single-card:hover {
+            background: rgba(255, 107, 107, 0.1);
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+        
+        .single-year {
+            color: var(--secondary);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        .collaborations-section {
+            margin-top: 4rem;
+        }
+        
+        .collab-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .collab-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary);
+        }
+        
+        .now-playing {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10, 10, 10, 0.95);
+            padding: 1rem;
+            border-top: 2px solid var(--primary);
+            display: none;
+            z-index: 1000;
+        }
+        
+        .now-playing.active {
+            display: block;
+        }
+        
+        .player-controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .player-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .player-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .player-btn {
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .player-btn:hover {
+            color: var(--primary);
+        }
+        
+        .player-progress {
+            flex-grow: 1;
+            margin: 0 2rem;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            width: 30%;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html" class="active"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="discography-hero">
+            <h1 class="page-title">ДИСКОГРАФИЯ</h1>
+            <p class="page-subtitle">Все альбомы, синглы и коллаборации группы «Пицца»</p>
+        </div>
+		<section class="section fade-in">
+            <h2 class="section-title"><i class="fas fa-album"></i> Студийные альбомы</h2>
+            
+            <div class="albums-grid">
+                <!-- Альбом 1: Кухня -->
+                <div class="album-card-large">
+                    <div class="album-cover-large">
+                        <img src="https://avatars.mds.yandex.net/i?id=5c9743cd0ec42e2622060c3b6055a382042de80b-4117467-images-thumbs&n=13" alt="Кухня">
+                        <div class="album-year-badge">2012</div>
+                    </div>
+                    <div class="album-info-large">
+                        <h3 class="album-title-large">"Кухня"</h3>
+                        <p style="color: var(--secondary); margin-bottom: 1rem;">Дебютный альбом • 12 треков • 45 мин</p>
+                        
+                        <div class="album-tracks">
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">1.</span>
+                                    Пятница
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Пятница"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">2.</span>
+                                    Париж
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Париж"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">3.</span>
+                                    Надя
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Надя"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">4.</span>
+                                    Оружие
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Оружие"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">5.</span>
+                                    Фары
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Фары"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="album-stats">
+                            <span><i class="fas fa-calendar"></i> Выпущен: 15.03.2012</span>
+                            <span><i class="fas fa-headphones"></i> 50M+ прослушиваний</span>
+                        </div>
+                        
+                        <div style="margin-top: 1rem;">
+                            <a href="order.html?album=kitchen" class="btn-secondary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">
+                                <i class="fas fa-shopping-cart"></i> Купить альбом
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Альбом 2: На всю планету Земля -->
+                <div class="album-card-large">
+                    <div class="album-cover-large">
+                        <img src="https://avatars.mds.yandex.net/i?id=e4f2888e22dc60026403cb6b16cf6366edbbdfa3-9147160-images-thumbs&n=13" alt="На всю планету Земля">
+                        <div class="album-year-badge">2014</div>
+                    </div>
+                    <div class="album-info-large">
+                        <h3 class="album-title-large">"На всю планету Земля"</h3>
+						<p style="color: var(--secondary); margin-bottom: 1rem;">Второй альбом • 14 треков • 52 мин</p>
+                        
+                        <div class="album-tracks">
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">1.</span>
+                                    Лифт
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Лифт"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">2.</span>
+                                    Кто ты будешь такой?
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Кто ты будешь такой?"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">3.</span>
+                                    Вторник
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Вторник"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">4.</span>
+                                    Океан
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Океан"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">5.</span>
+                                    Самолёт
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Самолёт"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="album-stats">
+                            <span><i class="fas fa-calendar"></i> Выпущен: 20.09.2014</span>
+                            <span><i class="fas fa-headphones"></i> 80M+ прослушиваний</span>
+                        </div>
+                        
+                        <div style="margin-top: 1rem;">
+                            <a href="order.html?album=earth" class="btn-secondary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">
+                                <i class="fas fa-shopping-cart"></i> Купить альбом
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Альбом 3: Zavtra -->
+                <div class="album-card-large">
+                    <div class="album-cover-large">
+                        <img src="https://avatars.mds.yandex.net/i?id=9b2eb9ab00708a38ae1affc935c980a55f5f321d-12728950-images-thumbs&n=13" alt="Zavtra">
+                        <div class="album-year-badge">2016</div>
+                    </div>
+                    <div class="album-info-large">
+                        <h3 class="album-title-large">"Zavtra"</h3>
+                        <p style="color: var(--secondary); margin-bottom: 1rem;">Третий альбом • 13 треков • 48 мин</p>
+                        
+                        <div class="album-tracks">
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">1.</span>
+                                    Романс
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Романс"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">2.</span>
+									Лети (с Бьянкой)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Лети"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">3.</span>
+                                    Отражение (с Карандашом)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Отражение"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">4.</span>
+                                    Не люблю (с Нигативом)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Не люблю"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">5.</span>
+                                    Мир (с L'One)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Мир"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="album-stats">
+                            <span><i class="fas fa-calendar"></i> Выпущен: 18.05.2016</span>
+                            <span><i class="fas fa-headphones"></i> 120M+ прослушиваний</span>
+                        </div>
+                        
+                        <div style="margin-top: 1rem;">
+                            <a href="order.html?album=zavtra" class="btn-secondary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">
+                                <i class="fas fa-shopping-cart"></i> Купить альбом
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Альбом 4: Основано на нереальных событиях -->
+                <div class="album-card-large">
+                    <div class="album-cover-large">
+                        <img src="https://avatars.mds.yandex.net/i?id=15467569c885bada8e7981cfa7d84f3965c111b3-4017639-images-thumbs&n=13" alt="Основано на нереальных событиях">
+                        <div class="album-year-badge">2020</div>
+                    </div>
+                    <div class="album-info-large">
+                        <h3 class="album-title-large">"Основано на нереальных событиях"</h3>
+                        <p style="color: var(--secondary); margin-bottom: 1rem;">Четвертый альбом • 15 треков • 55 мин</p>
+                        
+                        <div class="album-tracks">
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">1.</span>
+                                    По краям (с Еленой Темниковой)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="По краям"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">2.</span>
+                                    Это хорошо
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Это хорошо"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">3.</span>
+                                    Вот тебе на
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Вот тебе на"></i>
+                            </div>
+							<div class="track-item">
+                                <div>
+                                    <span class="track-number">4.</span>
+                                    Мерцала
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Мерцала"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">5.</span>
+                                    Берега (с Саней ST)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Берега"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="album-stats">
+                            <span><i class="fas fa-calendar"></i> Выпущен: 12.11.2020</span>
+                            <span><i class="fas fa-headphones"></i> 90M+ прослушиваний</span>
+                        </div>
+                        
+                        <div style="margin-top: 1rem;">
+                            <a href="order.html?album=events" class="btn-secondary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">
+                                <i class="fas fa-shopping-cart"></i> Купить альбом
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Альбом 5: САХАР -->
+                <div class="album-card-large">
+                    <div class="album-cover-large">
+                        <img src="https://avatars.mds.yandex.net/i?id=0ea15ec784f23de8e0e7717bf664cfe3265c3d0b-5233821-images-thumbs&n=13" alt="САХАР">
+                        <div class="album-year-badge">2022</div>
+                    </div>
+                    <div class="album-info-large">
+                        <h3 class="album-title-large">"САХАР"</h3>
+                        <p style="color: var(--secondary); margin-bottom: 1rem;">Пятый альбом • 14 треков • 50 мин</p>
+                        
+                        <div class="album-tracks">
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">1.</span>
+                                    САХАР
+                                </div>
+                                <i class="fas fa-play track-play" data-track="САХАР"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">2.</span>
+                                    Залипательно (с Zivert)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Залипательно"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">3.</span>
+                                    Индиго (с Gayana)
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Индиго"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">4.</span>
+                                    Небеса
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Небеса"></i>
+                            </div>
+                            <div class="track-item">
+                                <div>
+                                    <span class="track-number">5.</span>
+                                    Витамин
+                                </div>
+                                <i class="fas fa-play track-play" data-track="Витамин"></i>
+                            </div>
+							</div>
+                        
+                        <div class="album-stats">
+                            <span><i class="fas fa-calendar"></i> Выпущен: 24.03.2022</span>
+                            <span><i class="fas fa-headphones"></i> 150M+ прослушиваний</span>
+                        </div>
+                        
+                        <div style="margin-top: 1rem;">
+                            <a href="order.html?album=sugar" class="btn-secondary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">
+                                <i class="fas fa-shopping-cart"></i> Купить альбом
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="singles-section fade-in">
+            <h2 class="section-title"><i class="fas fa-music"></i> Популярные синглы</h2>
+            
+            <div class="singles-grid">
+                <div class="single-card">
+                    <h4>Пятница</h4>
+                    <p class="single-year">2011</p>
+                </div>
+                <div class="single-card">
+                    <h4>Париж</h4>
+                    <p class="single-year">2012</p>
+                </div>
+                <div class="single-card">
+                    <h4>Лифт</h4>
+                    <p class="single-year">2014</p>
+                </div>
+                <div class="single-card">
+                    <h4>Романс</h4>
+                    <p class="single-year">2016</p>
+                </div>
+                <div class="single-card">
+                    <h4>Это хорошо</h4>
+                    <p class="single-year">2020</p>
+                </div>
+                <div class="single-card">
+                    <h4>САХАР</h4>
+                    <p class="single-year">2022</p>
+                </div>
+                <div class="single-card">
+                    <h4>Индиго (с Gayana)</h4>
+                    <p class="single-year">2024</p>
+                </div>
+                <div class="single-card">
+                    <h4>Залипательно (с Zivert)</h4>
+                    <p class="single-year">2023</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="collaborations-section fade-in">
+            <h2 class="section-title"><i class="fas fa-handshake"></i> Коллаборации</h2>
+            
+            <div class="collab-list">
+                <div class="collab-item">
+                    <h4>Бьянка</h4>
+                    <p>Песня "Лети" (2016)</p>
+                </div>
+                <div class="collab-item">
+                    <h4>Карандаш</h4>
+                    <p>Песня "Отражение" (2016)</p>
+                </div>
+                <div class="collab-item">
+                    <h4>Елена Темникова</h4>
+                    <p>Песня "По краям" (2020)</p>
+                </div>
+                <div class="collab-item">
+                    <h4>Zivert</h4>
+                    <p>Песня "Залипательно" (2023)</p>
+                </div>
+                <div class="collab-item">
+                    <h4>Gayana</h4>
+                    <p>Песня "Индиго" (2024)</p>
+                </div>
+                <div class="collab-item">
+                    <h4>Нигатив</h4>
+                    <p>Песня "Не люблю" (2016)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-chart-line"></i> Статистика прослушиваний</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 1.5rem;">
+                    <div style="text-align: center;">
+                        <h3 style="color: var(--primary); font-size: 2rem;">500M+</h3>
+                        <p>Всего прослушиваний</p>
+                    </div>
+                    <div style="text-align: center;">
+					<h3 style="color: var(--secondary); font-size: 2rem;">10M+</h3>
+                        <p>Ежемесячных слушателей</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 style="color: var(--accent); font-size: 2rem;">50+</h3>
+                        <p>Треков в каталоге</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 style="color: #FF6B6B; font-size: 2rem;">15+</h3>
+                        <p>Коллабораций</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Плеер -->
+    <div class="now-playing" id="player">
+        <div class="player-controls">
+            <div class="player-info">
+                <i class="fas fa-music" style="color: var(--primary);"></i>
+                <div>
+                    <div id="current-track">Не воспроизводится</div>
+                    <div style="font-size: 0.8rem; color: var(--gray);" id="current-album">Выберите трек для прослушивания</div>
+                </div>
+            </div>
+            
+            <div class="player-buttons">
+                <button class="player-btn" id="prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="player-btn" id="play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="player-btn" id="next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+            </div>
+            
+            <div class="player-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            
+            <button class="player-btn" id="close-player">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Плеер для треков
+        document.addEventListener('DOMContentLoaded', function() {
+            const playButtons = document.querySelectorAll('.track-play');
+            const player = document.getElementById('player');
+            const currentTrack = document.getElementById('current-track');
+            const playBtn = document.getElementById('play-btn');
+            const closePlayer = document.getElementById('close-player');
+			let isPlaying = false;
+            let currentTrackName = '';
+            
+            playButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const trackName = this.getAttribute('data-track');
+                    currentTrackName = trackName;
+                    currentTrack.textContent = trackName;
+                    
+                    // Определяем альбом по треку
+                    let album = 'Неизвестный альбом';
+                    if (['Пятница', 'Париж', 'Надя', 'Оружие', 'Фары'].includes(trackName)) {
+                        album = 'Альбом "Кухня" (2012)';
+                    } else if (['Лифт', 'Кто ты будешь такой?', 'Вторник', 'Океан', 'Самолёт'].includes(trackName)) {
+                        album = 'Альбом "На всю планету Земля" (2014)';
+                    } else if (['Романс', 'Лети', 'Отражение', 'Не люблю', 'Мир'].includes(trackName)) {
+                        album = 'Альбом "Zavtra" (2016)';
+                    } else if (['По краям', 'Это хорошо', 'Вот тебе на', 'Мерцала', 'Берега'].includes(trackName)) {
+                        album = 'Альбом "Основано на нереальных событиях" (2020)';
+                    } else if (['САХАР', 'Залипательно', 'Индиго', 'Небеса', 'Витамин'].includes(trackName)) {
+                        album = 'Альбом "САХАР" (2022)';
+                    }
+                    
+                    document.getElementById('current-album').textContent = album;
+                    
+                    // Показываем плеер
+                    player.classList.add('active');
+                    
+                    // Запускаем воспроизведение
+                    isPlaying = true;
+                    playBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                    
+                    // Анимация прогресса
+                    let progress = 0;
+                    const progressFill = document.getElementById('progress-fill');
+                    const progressInterval = setInterval(() => {
+                        if (isPlaying && progress < 100) {
+                            progress += 0.5;
+                            progressFill.style.width = progress + '%';
+                        } else if (progress >= 100) {
+                            clearInterval(progressInterval);
+                            isPlaying = false;
+                            playBtn.innerHTML = '<i class="fas fa-play"></i>';
+                        }
+                    }, 100);
+                });
+            });
+            
+            // Управление плеером
+            playBtn.addEventListener('click', function() {
+                isPlaying = !isPlaying;
+                this.innerHTML = isPlaying ? '<i class="fas fa-pause"></i>' : '<i class="fas fa-play"></i>';
+            });
+            
+            closePlayer.addEventListener('click', function() {
+                player.classList.remove('active');
+                isPlaying = false;
+                playBtn.innerHTML = '<i class="fas fa-play"></i>';
+            });
+            
+            // Кнопки предыдущий/следующий
+            document.getElementById('prev-btn').addEventListener('click', function() {
+                alert('Предыдущий трек');
+            });
+            
+            document.getElementById('next-btn').addEventListener('click', function() {
+                alert('Следующий трек');
+            });
+        });
+    </script>
+</body>
+</html>

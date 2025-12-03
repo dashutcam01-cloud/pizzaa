@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Источники</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+   <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | История</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* Специфические стили для страницы истории */
+        .timeline-container {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .timeline-item:hover {
+            transform: translateX(10px);
+            background: rgba(255, 107, 107, 0.1);
+            border-color: var(--primary);
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -40px;
+            top: 25px;
+            width: 20px;
+            height: 20px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 3px solid var(--dark);
+        }
+        
+        .timeline-year {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+        
+        .timeline-title {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--light);
+        }
+        
+        .timeline-content {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.7;
+        }
+        
+        .milestone {
+            background: rgba(255, 230, 109, 0.1);
+            border-left: 4px solid var(--accent);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .history-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            border-radius: 20px;
+        }
+        
+        .history-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline {
+                padding-left: 30px;
+            }
+            
+            .timeline::before {
+                left: 15px;
+            }
+            
+            .timeline-item::before {
+                left: -25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+	<div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html" class="active"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="history-hero">
+            <h1 class="page-title">ИСТОРИЯ ГРУППЫ</h1>
+            <p class="page-subtitle">Путь от Уфы до всероссийской славы - 14 лет музыкальной эволюции</p>
+        </div>
+
+        <div class="history-stats">
+            <div class="stat-box">
+                <div class="stat-number">14+</div>
+                <p>Лет на сцене</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">5</div>
+                <p>Студийных альбомов</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">150+</div>
+                <p>Концертов ежегодно</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">10M+</div>
+                <p>Прослушиваний в месяц</p>
+            </div>
+        </div>
+
+        <section class="section fade-in">
+            <div class="timeline-container">
+                <div class="timeline">
+                    <!-- 2009-2011 -->
+                    <div class="timeline-item">
+                        <div class="timeline-year">2009-2011</div>
+                        <h3 class="timeline-title">Начало в Уфе и переезд в Москву</h3>
+                        <div class="timeline-content">
+                            <p>История группы началась в Уфе, где родился и вырос лидер коллектива Сергей Приказчиков. Происходя из музыкальной семьи, Сергей с детства учился играть на гитаре, а его сестра Татьяна - на скрипке.</p>
+                            
+                            <div class="milestone">
+                                <strong>Ключевые события:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>Сергей переезжает в Москву в 2009 году</li>
+                                    <li>К нему присоединяется сестра Татьяна</li>
+                                    <li>Формируется основной состав группы</li>
+                                    <li>Появляется творческий псевдоним "Пицца"</li>
+                                </ul>
+                            </div>
+                            
+                            <p>В 2011 году группа выпустила дебютный сингл "Пятница". Для продвижения песни Сергей и продюсер использовали креативный подход - рассылали диски по радиостанциям в коробках с пиццей "4 сыра". Этот нестандартный маркетинговый ход сработал - песня сразу стала хитом.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2012-2013 -->
+                    <div class="timeline-item">
+                        <div class="timeline-year">2012-2013</div>
+                        <h3 class="timeline-title">Первый успех и дебютный альбом</h3>
+                        <div class="timeline-content">
+						<p>В 2012 году вышел дебютный альбом "Кухня", который сразу привлек внимание публики и критиков. Группа начала активно снимать клипы в разных странах мира.</p>
+                            
+                            <div class="milestone">
+                                <strong>Клипы этого периода:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>"Пятница" - снят в Лос-Анджелесе</li>
+                                    <li>"Надя" - снят в Киеве</li>
+                                    <li>"Париж" - снят в столице Франции</li>
+                                </ul>
+                            </div>
+                            
+                            <p>Появляются новые хиты: "Оружие", "Кто ты будешь такой?", "Фары". Группа начинает активно гастролировать по России, собирая полные залы. 2013 год становится переломным - "Пицца" из интернет-проекта превращается в одну из самых востребованных концертных групп страны.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2014-2015 -->
+                    <div class="timeline-item">
+                        <div class="timeline-year">2014-2015</div>
+                        <h3 class="timeline-title">Расцвет популярности и первые награды</h3>
+                        <div class="timeline-content">
+                            <p>2014 год - выход второго альбома "На всю планету Земля". Этот альбом принес группе первую серьезную популярность и признание в музыкальной индустрии.</p>
+                            
+                            <div class="milestone">
+                                <strong>Награды и достижения:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>Премия OOPS! Choice Awards - "Лучшая поп-группа"</li>
+                                    <li>Премия "Муз-ТВ" - "Прорыв года"</li>
+                                    <li>Песня "Лифт" признана "Песней года"</li>
+                                    <li>Первые большие сольные концерты в Москве</li>
+                                </ul>
+                            </div>
+                            
+                            <p>Группа начинает активно сотрудничать с другими артистами, участвует в крупных фестивалях. В 2015 году выходит сингл "Романс", посвященный жене Сергея Дарье, который становится одним из самых популярных треков группы.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2016-2017 -->
+                    <div class="timeline-item">
+                        <div class="timeline-year">2016-2017</div>
+                        <h3 class="timeline-title">Международное признание и альбом "Zavtra"</h3>
+                        <div class="timeline-content">
+                            <p>В 2016 году выходит третий студийный альбом "Zavtra" с дуэтом "Лети" с Бьянкой. Песня "Романс" получает "Золотой граммофон" - одну из самых престижных музыкальных премий России.</p>
+                            
+                            <div class="milestone">
+                                <strong>Коллаборации этого периода:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>"Лети" с Бьянкой</li>
+                                    <li>"Отражение" с Карандашом</li>
+                                    <li>"Не люблю" с Нигативом</li>
+                                    <li>"Мир" с L'Оne</li>
+                                </ul>
+                            </div>
+                            
+                            <p>2017 год становится рекордным по количеству концертов - группа отыгрывает более 150 выступлений по всей России и странам СНГ. "Пицца" подтверждает свой статус одного из самых востребованных живых коллективов страны.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2018-2019 -->
+					<div class="timeline-item">
+                        <div class="timeline-year">2018-2019</div>
+                        <h3 class="timeline-title">Эксперименты и музыкальный рост</h3>
+                        <div class="timeline-content">
+                            <p>Группа начинает экспериментировать со звучанием, добавляя в свою музыку элементы регги, фанка и урбан-соула. В этот период появляются такие хиты как "Это хорошо", "Вот тебе на", "Мерцала".</p>
+                            
+                            <div class="milestone">
+                                <strong>Музыкальные эксперименты:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>Интеграция регги-ритмов в поп-композиции</li>
+                                    <li>Эксперименты с электронным звучанием</li>
+                                    <li>Коллаборации с молодыми продюсерами</li>
+                                    <li>Участие в саундтреках к фильмам</li>
+                                </ul>
+                            </div>
+                            
+                            <p>Группа активно гастролирует по городам России, Украины, Беларуси, Казахстана. Концерты проходят с аншлагами, а билеты раскупаются за несколько недель до выступлений.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2020-2021 -->
+                    <div class="timeline-item">
+                        <div class="timeline-year">2020-2021</div>
+                        <h3 class="timeline-title">Пандемия и альбом "Основано на нереальных событиях"</h3>
+                        <div class="timeline-content">
+                            <p>В 2020 году, несмотря на пандемию, группа выпускает четвертый студийный альбом "Основано на нереальных событиях" с дуэтом "По краям" с Еленой Темниковой.</p>
+                            
+                            <div class="milestone">
+                                <strong>Адаптация к новым условиям:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>Проведение онлайн-концертов</li>
+                                    <li>Активность в социальных сетях</li>
+                                    <li>Создание уникального контента для фанатов</li>
+                                    <li>Участие в благотворительных проектах</li>
+                                </ul>
+                            </div>
+                            
+                            <p>Группа успешно адаптируется к новым реалиям, проводя онлайн-концерты, которые собирают сотни тысяч зрителей. В 2021 году "Пицца" становится одной из первых российских групп, вернувшихся к полноценным концертным выступлениям после снятия ограничений.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2022-2024 -->
+                    <div class="timeline-item">
+                        <div class="timeline-year">2022-2024</div>
+                        <h3 class="timeline-title">Современный период и новый альбом</h3>
+                        <div class="timeline-content">
+                            <p>В 2022 году выходит альбом "САХАР", который становится самым успешным в истории группы. Группа продолжает активную концертную деятельность, участвует в крупных фестивалях.</p>
+                            
+                            <div class="milestone">
+                                <strong>Современные достижения:</strong>
+                                <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                                    <li>Выпуск альбома "САХАР" (2022)</li>
+                                    <li>Сингл "Индиго" с Gayana (2024)</li>
+                                    <li>Номинация на премию "Муз-ТВ" за коллаборацию "Залипательно" с Zivert</li>
+                                    <li>Более 200 концертов за два года</li>
+                                </ul>
+                            </div>
+							<p>На сегодняшний день "Пицца" остается одной из самых успешных и узнаваемых российских поп-групп с уникальным звучанием, сочетающим хип-хоп, поп-соул, регги и фанк. Группа продолжает радовать поклонников новыми релизами и масштабными концертными турами.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-quote-left"></i> Цитаты участников</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 1.5rem;">
+                    <div style="background: rgba(255, 255, 255, 0.05); padding: 1.5rem; border-radius: 10px; border-left: 4px solid var(--primary);">
+                        <p style="font-style: italic; margin-bottom: 1rem;">"Мы никогда не планировали стать знаменитыми. Просто делали то, что любим, и люди это оценили."</p>
+                        <p style="color: var(--primary); font-weight: 600;">— Сергей Приказчиков</p>
+                    </div>
+                    <div style="background: rgba(255, 255, 255, 0.05); padding: 1.5rem; border-radius: 10px; border-left: 4px solid var(--secondary);">
+                        <p style="font-style: italic; margin-bottom: 1rem;">"Музыка - это наш способ говорить с миром. Каждая песня - это история, которую мы хотим рассказать."</p>
+                        <p style="color: var(--secondary); font-weight: 600;">— Татьяна Приказчикова</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+						

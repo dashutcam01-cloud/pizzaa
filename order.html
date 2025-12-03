@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Заказ альбома</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="active order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="page-header fade-in">
+            <h1 class="page-title">ЗАКАЗ АЛЬБОМА</h1>
+            <p class="page-subtitle">Оформите заказ на альбомы группы «Пицца» с доставкой по всей России</p>
+        </div>
+
+        <div class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-shopping-bag"></i> Доступные товары</h2>
+                <div class="album-grid">
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Кухня">
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">"Кухня" (2012)</h3>
+                            <p class="album-year">Делюкс-издание</p>
+                            <p class="album-price">799 руб.</p>
+                        </div>
+                    </div>
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="На всю планету Земля">
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">"На всю планету Земля" (2014)</h3>
+                            <p class="album-year">Юбилейное издание</p>
+                            <p class="album-price">899 руб.</p>
+                        </div>
+                    </div>
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Zavtra">
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">"Zavtra" (2016)</h3>
+                            <p class="album-year">Ограниченный тираж</p>
+                            <p class="album-price">999 руб.</p>
+                        </div>
+                    </div>
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Основано на нереальных событиях">
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">"Основано на нереальных событиях" (2020)</h3>
+                            <p class="album-year">С автографом</p>
+                            <p class="album-price">1099 руб.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section fade-in">
+            <div class="form-container">
+                <h2 class="section-title" style="text-align: center; margin-bottom: 2rem;"><i class="fas fa-file-alt"></i> Форма заказа</h2>
+                
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label class="form-label" for="name">ФИО *</label>
+                        <input type="text" id="name" name="name" class="form-input" required placeholder="Иванов Иван Иванович">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email *</label>
+                        <input type="email" id="email" name="email" class="form-input" required placeholder="example@mail.ru">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" required placeholder="+7 (900) 123-45-67">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="address">Адрес доставки *</label>
+                        <textarea id="address" name="address" class="form-textarea" rows="3" required placeholder="Город, улица, дом, квартира"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="album">Выберите альбом *</label>
+                        <select id="album" name="album" class="form-select" required>
+                            <option value="">-- Выберите альбом --</option>
+                            <option value="kitchen">"Кухня" (2012) - 799 руб.</option>
+                            <option value="earth">"На всю планету Земля" (2014) - 899 руб.</option>
+                            <option value="zavtra">"Zavtra" (2016) - 999 руб.</option>
+                            <option value="events">"Основано на нереальных событиях" (2020) - 1099 руб.</option>
+                            <option value="sugar">"САХАР" (2022) - 1199 руб.</option>
+                            <option value="indigo">Сингл "Индиго" (2024) - 499 руб.</option>
+                            <option value="collection">Полная коллекция (5 альбомов) - 2999 руб.</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="quantity">Количество *</label>
+                        <input type="number" id="quantity" name="quantity" class="form-input" min="1" max="10" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="format">Формат *</label>
+                        <select id="format" name="format" class="form-select" required>
+                            <option value="cd">CD</option>
+                            <option value="vinyl">Винил</option>
+                            <option value="deluxe">Делюкс-издание</option>
+                            <option value="digital">Цифровая версия</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Дополнительные опции</label>
+                        <div style="margin-top: 0.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem;">
+                                <input type="checkbox" name="options[]" value="autograph"> Автограф участников (+200 руб.)
+                            </label>
+                            <label style="display: block; margin-bottom: 0.5rem;">
+                                <input type="checkbox" name="options[]" value="poster"> Плакат группы (+150 руб.)
+                            </label>
+                            <label style="display: block;">
+                                <input type="checkbox" name="options[]" value="gift"> Подарочная упаковка (+100 руб.)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="comment">Комментарий к заказу</label>
+                        <textarea id="comment" name="comment" class="form-textarea" rows="3" placeholder="Особые пожелания, время доставки и т.д."></textarea>
+                    </div>
+
+                    <div class="form-group" style="background: rgba(255, 107, 107, 0.1); padding: 1.5rem; border-radius: 10px; text-align: center;">
+                        <h3 style="margin-bottom: 0.5rem; color: var(--primary);">Итоговая стоимость:</h3>
+                        <p style="font-size: 2rem; font-weight: bold; color: var(--light);" id="orderTotal">0 руб.</p>
+                        <p style="font-size: 0.9rem; color: var(--gray); margin-top: 0.5rem;">* Доставка рассчитывается отдельно после оформления заказа</p>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="form-submit">
+                            <i class="fas fa-paper-plane"></i> Оформить заказ
+                        </button>
+                    </div>
+
+                    <p style="text-align: center; color: var(--gray); font-size: 0.9rem;">
+                        Нажимая кнопку, вы соглашаетесь с <a href="#" style="color: var(--secondary);">правилами обработки данных</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+
+        <div class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-shipping-fast"></i> Информация о доставке</h2>
+                <div class="delivery-info">
+                    <div class="delivery-item">
+                        <i class="fas fa-truck"></i>
+                        <div>
+                            <h3>Сроки доставки</h3>
+                            <p>По России: 3-10 рабочих дней<br>По Москве: 1-2 рабочих дня<br>Самовывоз: пункты выдачи по всей стране</p>
+                        </div>
+                    </div>
+                    <div class="delivery-item">
+                        <i class="fas fa-credit-card"></i>
+                        <div>
+                            <h3>Способы оплаты</h3>
+                            <p>Банковской картой онлайн<br>Наличными при получении<br>Электронные кошельки (ЮMoney, Qiwi)</p>
+                        </div>
+                    </div>
+                    <div class="delivery-item">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <h3>Поддержка</h3>
+                            <p>Есть вопросы? Звоните: 8-800-555-35-35<br>Или пишите на: shop@pizza-music.ru<br>Работаем с 9:00 до 21:00 ежедневно</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

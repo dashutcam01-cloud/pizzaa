@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | О группе</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html" class="active"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="page-header fade-in">
+            <h1 class="page-title">О ГРУППЕ</h1>
+            <p class="page-subtitle">Узнайте больше об участниках, музыкальном стиле и истории создания коллектива</p>
+        </div>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-users"></i> Основная информация</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Название:</strong> "Пицца"
+                    </div>
+                    <div class="info-item">
+                        <strong>Страна:</strong> Россия
+                    </div>
+                    <div class="info-item">
+                        <strong>Город:</strong> Москва
+                    </div>
+                    <div class="info-item">
+                        <strong>Годы активности:</strong> 2010 - настоящее время
+                    </div>
+                    <div class="info-item">
+                        <strong>Жанры:</strong> Поп, хип-хоп, поп-соул, регги, фанк, урбан-соул
+                    </div>
+                    <div class="info-item">
+                        <strong>Состав:</strong> 3 человека
+                    </div>
+                    <div class="info-item">
+                        <strong>Лейблы:</strong> Zion Music, Sony Music Russia
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-music"></i> Музыкальный стиль</h2>
+                <p>Группа «Пицца» известна своим уникальным звучанием, которое сочетает в себе элементы различных музыкальных стилей:</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                    <li><strong>Поп-музыка</strong> — основа большинства композиций</li>
+                    <li><strong>Хип-хоп</strong> — ритмические и текстовые элементы</li>
+                    <li><strong>Регги</strong> — характерные ритмы и атмосфера</li>
+                    <li><strong>Фанк</strong> — живые инструментальные партии</li>
+                    <li><strong>Поп-соул</strong> — эмоциональные вокальные партии</li>
+                </ul>
+                <p>Такой микс стилей создает узнаваемое звучание группы, которое покорило миллионы слушателей по всей России.</p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2 class="section-title"><i class="fas fa-user-friends"></i> Состав группы</h2>
+            <div class="member-grid">
+                <div class="member-card">
+                    <div class="member-image">
+                        <img src="https://avatars.mds.yandex.net/get-entity_search/2038203/1219447657/S600xU_2x" alt="Сергей Приказчиков">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Сергей Приказчиков</h3>
+                        <p class="member-role">Солист, автор песен, аранжировщик</p>
+                        <p>Основатель и лидер группы. Родился 12 августа 1986 года в Уфе. Автор большинства песен группы. Известен своим уникальным вокалом и харизмой.</p>
+                        <div class="member-details">
+                            <p><i class="fas fa-guitar"></i> <strong>Инструменты:</strong> гитара, клавишные</p>
+                            <p><i class="fas fa-calendar"></i> <strong>В группе с:</strong> 2010 (основатель)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=579c4fcdaf9200f689f47914af3c211f_l-9152878-images-thumbs&n=13" alt="Татьяна Приказчикова">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Татьяна Приказчикова</h3>
+                        <p class="member-role">Клавишные, скрипка, бэк-вокал</p>
+                        <p>Младшая сестра Сергея. В группе с момента основания. Окончила музыкальное училище по классу скрипки. Отвечает за аранжировки и бэк-вокал.</p>
+                        <div class="member-details">
+                            <p><i class="fas fa-guitar"></i> <strong>Инструменты:</strong> скрипка, фортепиано</p>
+                            <p><i class="fas fa-calendar"></i> <strong>В группе с:</strong> 2010</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=88b72e0ee00256ab61d3bffa9277a70c_l-8226521-images-thumbs&n=13" alt="Николай Смирнов">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Николай Смирнов</h3>
+                        <p class="member-role">Гитара, бэк-вокал</p>
+                        <p>Участник группы с момента создания. Профессиональный гитарист с классическим музыкальным образованием. Создает уникальные гитарные партии для песен группы.</p>
+                        <div class="member-details">
+                            <p><i class="fas fa-guitar"></i> <strong>Инструменты:</strong> гитара, бас-гитара</p>
+                            <p><i class="fas fa-calendar"></i> <strong>В группе с:</strong> 2010</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-trophy"></i> Достижения и награды</h2>
+                <div class="achievements">
+                    <div class="achievement-item">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3>OOPS! Choice Awards</h3>
+                            <p>Лучшая поп-группа (2014)</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3>Премия "Муз-ТВ"</h3>
+                            <p>Прорыв года (2014)</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3>"Золотой граммофон"</h3>
+                            <p>За песню "Романс" (2016)</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h3>"Песня года"</h3>
+                            <p>За песню "Лифт" (2014)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

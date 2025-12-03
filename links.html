@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Источники</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="page-header fade-in">
+            <h1 class="page-title">ИСТОЧНИКИ</h1>
+            <p class="page-subtitle">Список использованных информационных ресурсов</p>
+        </div>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-book"></i> Использованные источники</h2>
+                
+                <div style="margin-top: 2rem;">
+                    <ol style="padding-left: 1.5rem;">
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Официальный сайт группы "Пицца"</strong><br>
+                            URL: <a href="http://pizza-music.ru" target="_blank" style="color: var(--secondary);">http://pizza-music.ru</a><br>
+                            Дата обращения: 23.10.2025
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Официальная страница ВКонтакте</strong><br>
+                            URL: <a href="https://vk.com/pizzamusic" target="_blank" style="color: var(--secondary);">https://vk.com/pizzamusic</a><br>
+                            Дата обращения: 23.10.2025
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>YouTube-канал группы</strong><br>
+                            URL: <a href="https://www.youtube.com/c/pizzamusic" target="_blank" style="color: var(--secondary);">https://www.youtube.com/c/pizzamusic</a><br>
+                            Дата обращения: 23.10.2025
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>24СМИ - Биография группы</strong><br>
+                            URL: <a href="https://24smi.org/celebrity/64019-pitstsa.html" target="_blank" style="color: var(--secondary);">https://24smi.org/celebrity/64019-pitstsa.html</a><br>
+                            Дата обращения: 23.10.2025
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Wikipedia - Группа "Пицца"</strong><br>
+                            URL: <a href="https://ru.wikipedia.org/wiki/Пицца_(группа)" target="_blank" style="color: var(--secondary);">https://ru.wikipedia.org/wiki/Пицца_(группа)</a><br>
+                            Дата обращения: 23.10.2025
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Интервью с Сергеем Приказчиковым (РИА Новости)</strong><br>
+                            URL: <a href="https://ria.ru/20230405/pitstsa-1861356785.html" target="_blank" style="color: var(--secondary);">https://ria.ru/20230405/pitstsa-1861356785.html</a><br>
+                            Дата обращения: 23.10.2025
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Статья в журнале "Афиша"</strong><br>
+                            "История успеха группы 'Пицца'", выпуск №45, 2023 год
+                        </li>
+                        
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Интервью для "Музыкальной газеты"</strong><br>
+                            Выпуск от 15.03.2024, стр. 12-15
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-images"></i> Источники изображений</h2>
+                
+                <div style="margin-top: 1.5rem;">
+                    <ul style="padding-left: 1.5rem;">
+                        <li style="margin-bottom: 1rem;">
+                            <strong>Unsplash</strong> - бесплатные стоковые фотографии<br>
+                            URL: <a href="https://unsplash.com" target="_blank" style="color: var(--secondary);">https://unsplash.com</a>
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            <strong>Biografii.net</strong> - фотографии участников группы<br>
+                            URL: <a href="https://biografii.net" target="_blank" style="color: var(--secondary);">https://biografii.net</a>
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            <strong>Официальные пресс-релизы группы</strong> - промо-материалы
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-code"></i> Технические ресурсы</h2>
+                
+                <div style="margin-top: 1.5rem;">
+                    <ul style="padding-left: 1.5rem;">
+                        <li style="margin-bottom: 1rem;">
+                            <strong>Font Awesome</strong> - иконки<br>
+                            URL: <a href="https://fontawesome.com" target="_blank" style="color: var(--secondary);">https://fontawesome.com</a>
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            <strong>Google Fonts</strong> - шрифты Montserrat и Open Sans<br>
+                            URL: <a href="https://fonts.google.com" target="_blank" style="color: var(--secondary);">https://fonts.google.com</a>
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            <strong>MDN Web Docs</strong> - документация по HTML, CSS, JavaScript<br>
+                            URL: <a href="https://developer.mozilla.org" target="_blank" style="color: var(--secondary);">https://developer.mozilla.org</a>
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            <strong>W3Schools</strong> - учебные материалы по веб-разработке<br>
+                            URL: <a href="https://www.w3schools.com" target="_blank" style="color: var(--secondary);">https://www.w3schools.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-graduation-cap"></i> Учебные материалы</h2>
+                
+                <div style="margin-top: 1.5rem;">
+                    <ol style="padding-left: 1.5rem;">
+                        <li style="margin-bottom: 1rem;">
+                            Городулин В. HTML справочник [Электронный ресурс]: перс. сайт. Москва, 2008.
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            Комолова Н.В. Самоучитель HTML. – СПб.: Питер, 2009. – 272 с.
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            Фримен Э., Робсон Э. Изучаем HTML, XHTML и CSS. – СПб.: Питер, 2015.
+                        </li>
+                        
+                        <li style="margin-bottom: 1rem;">
+                            Дакетт Д. HTML и CSS. Разработка и дизайн веб-сайтов. – М.: Эксмо, 2018.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

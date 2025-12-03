@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Источники</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --dark: #292F36;
+    --light: #F7FFF7;
+    --accent: #FFE66D;
+    --gray: #6C757D;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #0a0a0a;
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--light);
+}
+
+.logo i {
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: var(--light);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255, 107, 107, 0.1);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.nav-menu .active {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+.order-btn {
+    background: linear-gradient(45deg, var(--primary), #FF8E53);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+}
+
+.order-btn:hover {
+    background: linear-gradient(45deg, #FF8E53, var(--primary));
+    transform: scale(1.05);
+}
+
+/* Основной контент */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+/* Карточки */
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    background: rgba(255, 107, 107, 0.1);
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Футер */
+.footer {
+    background: rgba(10, 10, 10, 0.95);
+    margin-top: 5rem;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid var(--primary);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Добавьте это для иконок Font Awesome в заголовке */
+</style>
+
+<!-- И добавьте эти ссылки в <head> каждого HTML-файла -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пицца | Фильмография</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* Специфические стили для фильмографии */
+        .filmography-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1489599809516-9827b6d1cf13?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            border-radius: 20px;
+        }
+        
+        .films-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .film-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .film-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary);
+        }
+        
+        .film-poster {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .film-poster img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .film-card:hover .film-poster img {
+            transform: scale(1.1);
+        }
+        
+        .film-year {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .film-type {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+        }
+        
+        .film-info {
+            padding: 1.5rem;
+        }
+        
+        .film-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--light);
+        }
+        
+        .film-original-title {
+            color: var(--secondary);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        
+        .film-description {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+        
+        .film-details {
+            display: flex;
+            justify-content: space-between;
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .watch-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+        }
+        
+        .watch-btn:hover {
+            background: #ff5252;
+            transform: translateY(-2px);
+        }
+        
+        .music-videos-section {margin-top: 4rem;
+        }
+        
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .video-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .video-card:hover {
+            background: rgba(255, 107, 107, 0.1);
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+        
+        .video-thumbnail {
+            height: 150px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary);
+        }
+        
+        .concert-films-section {
+            margin-top: 4rem;
+        }
+        
+        .concerts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .concert-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .concert-card:hover {
+            background: rgba(78, 205, 196, 0.1);
+            transform: translateY(-5px);
+        }
+        
+        .concert-icon {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        
+        .awards-section {
+            margin-top: 4rem;
+        }
+        
+        .awards-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .award-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>ПИЦЦА</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="info.html"><i class="fas fa-info-circle"></i> О группе</a></li>
+                <li><a href="history.html"><i class="fas fa-history"></i> История</a></li>
+                <li><a href="discography.html"><i class="fas fa-compact-disc"></i> Дискография</a></li>
+                <li><a href="filmography.html" class="active"><i class="fas fa-film"></i> Фильмография</a></li>
+                <li><a href="contacts.html"><i class="fas fa-address-book"></i> Контакты</a></li>
+                <li><a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i> Заказать альбом</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="filmography-hero">
+            <h1 class="page-title">ФИЛЬМОГРАФИЯ</h1>
+            <p class="page-subtitle">Клипы, концертные фильмы и участие в кино</p>
+        </div>
+
+        <section class="section fade-in">
+            <h2 class="section-title"><i class="fas fa-video"></i> Клипы и музыкальные видео</h2>
+            
+            <div class="films-grid">
+                <!-- Клип 1 -->
+                <div class="film-card">
+                    <div class="film-poster">
+					<img src="https://avatars.mds.yandex.net/i?id=5c9743cd0ec42e2622060c3b6055a382042de80b-4117467-images-thumbs&n=13" alt="Пятница">
+                        <div class="film-year">2011</div>
+                        <div class="film-type">Клип</div>
+                    </div>
+                    <div class="film-info">
+                        <h3 class="film-title">Пятница</h3>
+                        <p class="film-original-title">Friday</p>
+                        <p class="film-description">Дебютный клип группы, снятый в Лос-Анджелесе. Видео показывает один день из жизни молодых людей в большом городе.</p>
+                        <div class="film-details">
+                            <span><i class="fas fa-clock"></i> 4:15</span>
+                            <span><i class="fas fa-eye"></i> 50M+ просмотров</span>
+                            <span><i class="fas fa-user"></i> Реж. Иван Дёмин</span>
+                        </div>
+                        <a href="https://vkvideo.ru/video248523920_456239081" target="_blank" class="watch-btn">
+                            <i class="fab fa-youtube"></i> Смотреть
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Клип 2 -->
+                <div class="film-card">
+                    <div class="film-poster">
+                        <img src="https://avatars.mds.yandex.net/i?id=5c9743cd0ec42e2622060c3b6055a382042de80b-4117467-images-thumbs&n=13" alt="Париж">
+                        <div class="film-year">2012</div>
+                        <div class="film-type">Клип</div>
+                    </div>
+                    <div class="film-info">
+                        <h3 class="film-title">Париж</h3>
+                        <p class="film-original-title">Paris</p>
+                        <p class="film-description">Романтический клип, снятый в столице Франции. История любви на фоне парижских достопримечательностей.</p>
+                        <div class="film-details">
+                            <span><i class="fas fa-clock"></i> 3:52</span>
+                            <span><i class="fas fa-eye"></i> 35M+ просмотров</span>
+                            <span><i class="fas fa-user"></i> Реж. Анна Смирнова</span>
+                        </div>
+                        <a href="https://vkvideo.ru/video-104895833_171587382" target="_blank" class="watch-btn">
+                            <i class="fab fa-youtube"></i> Смотреть
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Клип 3 -->
+                <div class="film-card">
+                    <div class="film-poster">
+                        <img src="https://avatars.mds.yandex.net/i?id=0217b3561c2488ec849a6ee59e3dc405d3ee705a-6969813-images-thumbs&n=13" alt="Лифт">
+                        <div class="film-year">2014</div>
+                        <div class="film-type">Клип</div>
+                    </div>
+                    <div class="film-info">
+                        <h3 class="film-title">Лифт</h3>
+                        <p class="film-original-title">Elevator</p>
+                        <p class="film-description">Концептуальный клип, снятый в одном из бизнес-центров Москвы. История случайной встречи в лифте.</p>
+                        <div class="film-details">
+                            <span><i class="fas fa-clock"></i> 4:30</span>
+                            <span><i class="fas fa-eye"></i> 80M+ просмотров</span>
+                            <span><i class="fas fa-user"></i> Реж. Дмитрий Иванов</span>
+                        </div>
+                        <a href="https://vkvideo.ru/video111153686_456239032" target="_blank" class="watch-btn">
+                            <i class="fab fa-youtube"></i> Смотреть
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Клип 4 -->
+                <div class="film-card">
+                    <div class="film-poster">
+                        <img src="https://avatars.mds.yandex.net/i?id=cf0a58deb02c7891ce35a450759a32ee14842b87-5342458-images-thumbs&n=13" alt="Романс">
+						<div class="film-year">2016</div>
+                        <div class="film-type">Клип</div>
+                    </div>
+                    <div class="film-info">
+                        <h3 class="film-title">Романс</h3>
+                        <p class="film-original-title">Romance</p>
+                        <p class="film-description">Лирический клип, посвященный жене Сергея Дарье. Снят в старинной усадьбе под Москвой.</p>
+                        <div class="film-details">
+                            <span><i class="fas fa-clock"></i> 5:10</span>
+                            <span><i class="fas fa-eye"></i> 120M+ просмотров</span>
+                            <span><i class="fas fa-user"></i> Реж. Сергей Приказчиков</span>
+                        </div>
+                        <a href="https://vkvideo.ru/video-58212103_456239553" target="_blank" class="watch-btn">
+                            <i class="fab fa-youtube"></i> Смотреть
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Клип 5 -->
+                <div class="film-card">
+                    <div class="film-poster">
+                        <img src="https://avatars.mds.yandex.net/i?id=0ea15ec784f23de8e0e7717bf664cfe3265c3d0b-5233821-images-thumbs&n=13 alt="САХАР">
+                        <div class="film-year">2022</div>
+                        <div class="film-type">Клип</div>
+                    </div>
+                    <div class="film-info">
+                        <h3 class="film-title">САХАР</h3>
+                        <p class="film-original-title">Sugar</p>
+                        <p class="film-description">Современный клип в стиле гиперпоп. Яркая визуализация и спецэффекты создают уникальную атмосферу.</p>
+                        <div class="film-details">
+                            <span><i class="fas fa-clock"></i> 3:45</span>
+                            <span><i class="fas fa-eye"></i> 150M+ просмотров</span>
+                            <span><i class="fas fa-user"></i> Реж. Максим Орлов</span>
+                        </div>
+                        <a href="https://youtube.com" target="_blank" class="watch-btn">
+                            <i class="fab fa-youtube"></i> Смотреть
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Клип 6 -->
+                <div class="film-card">
+                    <div class="film-poster">
+                        <img src="https://avatars.mds.yandex.net/i?id=5f9c7405f6892d272df7ace2f822ef68c87e911a-5232064-images-thumbs&n=13" alt="Индиго">
+                        <div class="film-year">2024</div>
+                        <div class="film-type">Клип</div>
+                    </div>
+                    <div class="film-info">
+                        <h3 class="film-title">Индиго</h3>
+                        <p class="film-original-title">Indigo (feat. Gayana)</p>
+                        <p class="film-description">Совместный клип с певицей Gayana. Футуристическая атмосфера и современная хореография.</p>
+                        <div class="film-details">
+                            <span><i class="fas fa-clock"></i> 4:20</span>
+                            <span><i class="fas fa-eye"></i> 25M+ просмотров</span>
+                            <span><i class="fas fa-user"></i> Реж. Екатерина Волкова</span>
+                        </div>
+                        <a href=https://vkvideo.ru/video-177514294_456254851" target="_blank" class="watch-btn">
+                            <i class="fab fa-youtube"></i> Смотреть
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="music-videos-section fade-in">
+            <h2 class="section-title"><i class="fas fa-play-circle"></i> Другие музыкальные видео</h2>
+            
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+					<h4>Закулисье: Съемки клипа "Париж"</h4>
+                    <p>Эксклюзивные кадры со съемок в Париже</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 15:30 • 2012
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h4>Акустическая версия "Романс"</h4>
+                    <p>Живое исполнение в студии</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 5:45 • 2017
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h4>Как создавался "САХАР"</h4>
+                    <p>Документальный фильм о создании альбома</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 25:10 • 2022
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h4>Тур "Zavtra": Лучшие моменты</h4>
+                    <p>Хайлайты концертного тура 2016-2017</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 18:20 • 2017
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="concert-films-section fade-in">
+            <h2 class="section-title"><i class="fas fa-headphones"></i> Концертные фильмы</h2>
+            
+            <div class="concerts-grid">
+                <div class="concert-card">
+                    <div class="concert-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h4>Живой концерт в Москве (2018)</h4>
+                    <p>Крокус Сити Холл</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 2ч 15мин
+                    </div>
+                </div>
+                
+                <div class="concert-card">
+                    <div class="concert-icon">
+                        <i class="fas fa-guitar"></i>
+                    </div>
+                    <h4>Zavtra Tour: Санкт-Петербург (2019)</h4>
+                    <p>Ледовый дворец</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 2ч 30мин
+                    </div>
+                </div>
+                
+                <div class="concert-card">
+                    <div class="concert-icon">
+                        <i class="fas fa-drum"></i>
+                    </div>
+                    <h4>Онлайн-концерт "Дома с Пиццей" (2021)</h4>
+                    <p>Специальный онлайн-проект</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 1ч 45мин
+                    </div>
+                </div>
+                
+                <div class="concert-card">
+                    <div class="concert-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Юбилейный концерт 10 лет (2022)</h4>
+                    <p>ВТБ Арена</p>
+                    <div style="margin-top: 1rem; color: var(--gray); font-size: 0.9rem;">
+                        <i class="fas fa-clock"></i> 3ч 00мин
+                    </div>
+					</div>
+            </div>
+        </section>
+
+        <section class="awards-section fade-in">
+            <h2 class="section-title"><i class="fas fa-trophy"></i> Награды за клипы</h2>
+            
+            <div class="awards-list">
+                <div class="award-item">
+                    <h4>RU.TV (2014)</h4>
+                    <p>Лучший клип - "Лифт"</p>
+                </div>
+                
+                <div class="award-item">
+                    <h4>Muz-TV (2016)</h4>
+                    <p>Лучшая режиссура - "Романс"</p>
+                </div>
+                
+                <div class="award-item">
+                    <h4>Овация (2017)</h4>
+                    <p>Клип года - "Лети" (с Бьянкой)</p>
+                </div>
+                
+                <div class="award-item">
+                    <h4>YouTube Awards (2022)</h4>
+                    <p>50 миллионов просмотров - "САХАР"</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="info-card">
+                <h2 class="card-title"><i class="fas fa-film"></i> Статистика видео</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 1.5rem;">
+                    <div style="text-align: center;">
+                        <h3 style="color: var(--primary); font-size: 2rem;">40+</h3>
+                        <p>Музыкальных клипов</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 style="color: var(--secondary); font-size: 2rem;">500M+</h3>
+                        <p>Всего просмотров на YouTube</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 style="color: var(--accent); font-size: 2rem;">10+</h3>
+                        <p>Концертных фильмов</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 style="color: #FF6B6B; font-size: 2rem;">15+</h3>
+                        <p>Наград за клипы</p>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 2rem; text-align: center;">
+                    <a href="https://youtube.com" target="_blank" class="btn-primary" style="display: inline-flex; align-items: center; gap: 10px;">
+                        <i class="fab fa-youtube"></i> Перейти на YouTube-канал
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-pizza-slice"></i>
+                <h3>ГРУППА «ПИЦЦА»</h3>
+                <p>Официальный информационный сайт</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <a href="index.html">Главная</a>
+                <a href="info.html">О группе</a>
+                <a href="history.html">История</a>
+                <a href="discography.html">Дискография</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ресурсы</h4>
+                <a href="filmography.html">Фильмография</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html">Магазин</a>
+                <a href="links.html">Источники</a>
+            </div>
+            <div class="footer-social">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>Подпишитесь на наши обновления</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Группа «Пицца». Учебный проект. Все права защищены.
+			</p>
+            <p>Мурзина Д.А., БЭР2302</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
